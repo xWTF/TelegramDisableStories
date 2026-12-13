@@ -10,7 +10,7 @@
 
         <meta-data
             android:name="xposeddescription"
-            android:value="Disable Stories in Telegram official app" />
+            android:value="Disable Telegram Stories and restore Contacts in place of News" />
 
         <meta-data
             android:name="xposedminversion"

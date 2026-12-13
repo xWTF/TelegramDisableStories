@@ -3,9 +3,9 @@ Yet another simple Xposed module, which disables Stories feature in Telegram off
 
 I don't want to build Telegram myself, or use 3rd party apps, or cancel Premium subscription (I hate ADs in channels), so I made this.
 
-Tested with `LSPosed 1.9.2`, `Telegram 13.1.1`.
+Tested with `LSPosed 1.9.2`, `Telegram 13.4.6`.
 
-Also hides Telegram's official Stories and the Story posting button, with support for obfuscated releases.
+Also hides Telegram's official Stories and the Story posting button, and restores the Contacts tab in place of News. Supports obfuscated releases.
 
 ## Build
 
